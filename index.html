@@ -15,7 +15,18 @@
 .gallery-tools{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 38px}.filter-btn{border:1px solid #b8aea0;background:transparent;padding:12px 17px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#171717;cursor:pointer;transition:background .2s,color .2s}.filter-btn[aria-pressed=true]{background:#171717;color:#f4f1ea;border-color:#171717}.gallery-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}.gallery-card{position:relative;overflow:hidden;background:#d6d0c5;cursor:pointer}.gallery-card:nth-child(even){margin-top:90px}.gallery-card img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.gallery-card:hover img,.gallery-card:focus-visible img{transform:scale(1.035)}.gallery-card[hidden]{display:none}.gallery-caption{display:flex;justify-content:space-between;gap:12px;padding:14px 0}.gallery-caption h3{font:400 25px var(--serif);margin:0}.gallery-caption p{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--stone);margin:8px 0 0}.gallery-card .explore-label{position:absolute;bottom:18px;right:18px;background:#171717;color:#f4f1ea;padding:13px 16px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}.gallery-card:hover .explore-label,.gallery-card:focus-visible .explore-label{opacity:1;transform:none}
 @media(max-width:800px){.gallery-grid{grid-template-columns:1fr;gap:32px}.gallery-card:nth-child(even){margin-top:0;width:88%;margin-left:auto}.gallery-card .explore-label{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.gallery-card img,.gallery-card .explore-label{transition:none}}
-</style>
+<style>
+/* Gallery action placement fix: never cover titles or category labels */
+.gallery-card .explore-label{position:static;display:inline-flex;width:max-content;max-width:100%;margin:0 0 12px auto;background:#171717;color:#f4f1ea;padding:13px 16px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:1;transform:none;transition:background .2s}
+.gallery-card .explore-label:hover{background:#343434}
+.gallery-caption{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:14px 0 0}
+.gallery-caption h3{font:400 clamp(22px,3vw,25px) var(--serif);margin:0;overflow-wrap:anywhere}
+.gallery-caption p{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--stone);margin:8px 0 0;line-height:1.6}
+.gallery-caption>span{flex:none;font-size:11px;white-space:nowrap}
+@media(max-width:800px){.gallery-card .explore-label{margin:0 0 0 auto}.gallery-caption{gap:12px}.gallery-caption p{letter-spacing:.09em}}
+@media(max-width:380px){.gallery-caption{flex-wrap:wrap}.gallery-caption>span{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.gallery-card .explore-label{transition:none}}
+</style></style>
 </head>
 <body>
 <header class="topbar"><a class="brand" href="#" aria-label="Smart-Up Creative Interiors home"><div class="brand-mark">S</div><div class="brand-name">SMART-UP CREATIVE<span>INTERIORS · PORT HARCOURT</span></div></a><nav class="nav" id="nav"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#showroom">Showroom</a><a href="#about">Studio</a><a class="nav-cta" href="#contact">Start a Project ↗</a></nav><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" id="menu">MENU</button></header>
